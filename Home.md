@@ -19,7 +19,7 @@ II. Wymagania niefunkcjonalne.
 III. Przypadki użycia aplikacji
 
 1) po włączeniu aplikacji pojawia się ekran
-https://github.com/tomekk85/BankingApp/blob/master/src/main/resources/obrazki%20do%20wiki/0%20ekran%20po%20w%C5%82%C4%85czeniu.png
+![](https://github.com/tomekk85/BankingApp/blob/master/src/main/resources/obrazki%20do%20wiki/0%20ekran%20po%20w%C5%82%C4%85czeniu.png)
 
 IV. Diagram klas
 ![diagram-klas](https://github.com/tomekk85/BankingApp/blob/master/src/main/resources/class-diagram.png)
