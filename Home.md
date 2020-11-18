@@ -18,9 +18,13 @@ Welcome to the BankingApp wiki!
 
 **III. Przykłady działania aplikacji**
 
-1) po włączeniu aplikacji pojawia się ekran
+0) po włączeniu aplikacji pojawia się ekran
 
 ![](https://github.com/tomekk85/BankingApp/blob/master/src/main/resources/obrazki%20do%20wiki/0%20ekran%20po%20w%C5%82%C4%85czeniu.png)
+
+1) Wprowadznie danych do logowania
+
+![](https://github.com/tomekk85/BankingApp/blob/master/src/main/resources/obrazki%20do%20wiki/1%20Logowanie.png)
 
 **IV. Diagram klas**
 ![diagram-klas](https://github.com/tomekk85/BankingApp/blob/master/src/main/resources/class-diagram.png)
