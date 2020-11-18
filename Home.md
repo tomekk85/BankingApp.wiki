@@ -1,4 +1,4 @@
-Welcome to the BankingApp wiki!
+Welcome to the BankingApp wiki!\n
 Aplikacja BankingApp umożliwia:
 1) utworzenie nowego konta - wygenerowanie numeru karty oraz kodu PIN,
 2) logowanie poprzez podanie numeru konta i PINu
