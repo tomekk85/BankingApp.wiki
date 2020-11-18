@@ -26,6 +26,10 @@ Welcome to the BankingApp wiki!
 
 ![](https://github.com/tomekk85/BankingApp/blob/master/src/main/resources/obrazki%20do%20wiki/1%20Logowanie.png)
 
+2) Generowanie nowego numeru konta
+
+![](https://github.com/tomekk85/BankingApp/blob/master/src/main/resources/obrazki%20do%20wiki/2%20generowanie%20nowego%20konta.png)
+
 **IV. Diagram klas**
 ![diagram-klas](https://github.com/tomekk85/BankingApp/blob/master/src/main/resources/class-diagram.png)
 
