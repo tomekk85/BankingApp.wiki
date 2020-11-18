@@ -16,7 +16,7 @@ Welcome to the BankingApp wiki!
 3) docelowo odnotowywanie wszystkich operacji w logach
 4) interface apliakcji wykonany w czytelny dla użytkownika (np. formatowanie pola do wprowadznia numeru karty "#### #### #### ####")
 
-**III. Przypadki użycia aplikacji**
+**III. Przykłady działania aplikacji**
 
 1) po włączeniu aplikacji pojawia się ekran
 
