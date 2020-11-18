@@ -42,7 +42,8 @@ Welcome to the BankingApp wiki!
 
 ![](https://github.com/tomekk85/BankingApp/blob/master/src/main/resources/obrazki%20do%20wiki/4b%20Udane%20logowanie.png)
 
-6) Dokonanie wpłaty - po wciśnieciu przycisku "Wpłata" rozwinął się panel wpłaty
+6) Dokonanie wpłaty - po wciśnieciu przycisku "Wpłata" rozwinął się panel wpłaty,
+następnie wpisana zostaje kwota 450
 
 ![](https://github.com/tomekk85/BankingApp/blob/master/src/main/resources/obrazki%20do%20wiki/5a%20Wp%C5%82ata.png)
 
