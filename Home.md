@@ -1,6 +1,6 @@
 Welcome to the BankingApp wiki!
 
-I. Aplikacja BankingApp umożliwia:
+**I. Aplikacja BankingApp umożliwia:**
 1) utworzenie nowego konta - wygenerowanie numeru karty oraz kodu PIN,
 2) logowanie poprzez podanie numeru konta i PINu
 3) operacje na koncie:
@@ -10,19 +10,19 @@ I. Aplikacja BankingApp umożliwia:
 4) dodanie nowo utworzonego konta do bazy kont
 5) uaktualnienie salda po wykonanych operacjach na koncie(automatycznie)
 
-II. Wymagania niefunkcjonalne.
+**II. Wymagania niefunkcjonalne.**
 1) kontrola wersji za pomocą gita
 2) niezawodność aplikacji- aplikacja stworzona w taki sposób, żeby weliminować jak największą ilość błędów(np. w pole PIN można wpisać tylko maksymalnie 4 znaki i tylko cyfry)
 3) docelowo odnotowywanie wszystkich operacji w logach
 4) interface apliakcji wykonany w czytelny dla użytkownika (np. formatowanie pola do wprowadznia numeru karty "#### #### #### ####")
 
-III. Przypadki użycia aplikacji
+**III. Przypadki użycia aplikacji**
 
 1) po włączeniu aplikacji pojawia się ekran
 
 ![](https://github.com/tomekk85/BankingApp/blob/master/src/main/resources/obrazki%20do%20wiki/0%20ekran%20po%20w%C5%82%C4%85czeniu.png)
 
-IV. Diagram klas
+**IV. Diagram klas**
 ![diagram-klas](https://github.com/tomekk85/BankingApp/blob/master/src/main/resources/class-diagram.png)
 
-V. Diagram przypadków użycia
+**V. Diagram przypadków użycia**
