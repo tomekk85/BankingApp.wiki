@@ -56,7 +56,7 @@ następnie wpisana zostaje kwota 450 i wciśniety zostaje przycisk "Zatwierdź"
 
 ![](https://github.com/tomekk85/BankingApp/blob/master/src/main/resources/obrazki%20do%20wiki/6a%20Wyp%C5%82ata.png)
 
-9) Po dokonaniu wpłaty "Saldo" zostaje uaktualnione, a panel wpłaty/wypłaty zostaje ukryty
+9) Po dokonaniu wypłaty "Saldo" zostaje uaktualnione, a panel wpłaty/wypłaty zostaje ukryty
 
 ![](https://github.com/tomekk85/BankingApp/blob/master/src/main/resources/obrazki%20do%20wiki/6b%20Wyp%C5%82ata.png)
 
