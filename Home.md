@@ -30,6 +30,10 @@ Welcome to the BankingApp wiki!
 
 ![](https://github.com/tomekk85/BankingApp/blob/master/src/main/resources/obrazki%20do%20wiki/3%20Nieudane%20logowanie.png)
 
+3) Generowanie nowego konta - numer kary + kod PIN
+
+![](https://github.com/tomekk85/BankingApp/blob/master/src/main/resources/obrazki%20do%20wiki/2%20generowanie%20nowego%20konta.png)
+
 **IV. Diagram klas**
 ![diagram-klas](https://github.com/tomekk85/BankingApp/blob/master/src/main/resources/class-diagram.png)
 
