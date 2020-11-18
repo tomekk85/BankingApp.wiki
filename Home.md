@@ -48,6 +48,12 @@ następnie wpisana zostaje kwota 450 i wciśniety zostaje przycisk "Zatwierdź"
 
 ![](https://github.com/tomekk85/BankingApp/blob/master/src/main/resources/obrazki%20do%20wiki/5a%20Wp%C5%82ata.png)
 
+7) Po dokonaniu wpłaty "Saldo" zostaje uaktualnione, a panel wpłaty zostaje ukryty
+
+![](https://github.com/tomekk85/BankingApp/blob/master/src/main/resources/obrazki%20do%20wiki/5b%20Wp%C5%82ata.png)
+
+8)
+
 **IV. Diagram klas**
 ![diagram-klas](https://github.com/tomekk85/BankingApp/blob/master/src/main/resources/class-diagram.png)
 
