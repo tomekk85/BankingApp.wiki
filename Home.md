@@ -16,8 +16,9 @@ II. Wymagania niefunkcjonalne.
 3) docelowo odnotowywanie wszystkich operacji w logach
 4) interface apliakcji wykonany w czytelny dla użytkownika (np. formatowanie pola do wprowadznia numeru karty "#### #### #### ####")
 
+III. Przykłady użycia aplikacji
 
-III. Diagram klas
+IV. Diagram klas
 ![diagram-klas](https://github.com/tomekk85/BankingApp/blob/master/src/main/resources/class-diagram.png)
 
-IV. Diagram przypadków użycia
+V. Diagram przypadków użycia
