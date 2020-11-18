@@ -34,9 +34,13 @@ Welcome to the BankingApp wiki!
 
 ![](https://github.com/tomekk85/BankingApp/blob/master/src/main/resources/obrazki%20do%20wiki/2%20generowanie%20nowego%20konta.png)
 
-3) Powrót do ekranu logowania i podanie poprawnych danych
+4) Powrót do ekranu logowania i podanie poprawnych danych
 
 ![](https://github.com/tomekk85/BankingApp/blob/master/src/main/resources/obrazki%20do%20wiki/4a%20Udane%20logowanie.png)
+
+5) Poprawnie zalogowanie - przejście do ekranu Konto
+
+![](https://github.com/tomekk85/BankingApp/blob/master/src/main/resources/obrazki%20do%20wiki/4b%20Udane%20logowanie.png)
 
 **IV. Diagram klas**
 ![diagram-klas](https://github.com/tomekk85/BankingApp/blob/master/src/main/resources/class-diagram.png)
