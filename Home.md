@@ -19,3 +19,5 @@ II. Wymagania niefunkcjonalne.
 
 III. Diagram klas
 ![diagram-klas](https://github.com/tomekk85/BankingApp/blob/master/src/main/resources/class-diagram.png)
+
+IV. Diagram przypadków użycia
