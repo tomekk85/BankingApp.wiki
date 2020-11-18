@@ -14,7 +14,8 @@ II. Wymagania niefunkcjonalne.
 1) kontrola wersji za pomocą gita
 2) niezawodność aplikacji- aplikacja stworzona w taki sposób, żeby weliminować jak największą ilość błędów(np. w pole PIN można wpisać tylko maksymalnie 4 znaki i tylko cyfry)
 3) docelowo odnotowywanie wszystkich operacji w logach
-4) interface apliakcji wykonany w czytelny dla użytkownika (formatowanie pola do wprowadznia numeru karty "#### #### #### ####")
+4) interface apliakcji wykonany w czytelny dla użytkownika (np. formatowanie pola do wprowadznia numeru karty "#### #### #### ####")
+
 
 III. Diagram klas
 ![diagram-klas](https://github.com/tomekk85/BankingApp/blob/master/src/main/resources/class-diagram.png)
