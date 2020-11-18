@@ -72,3 +72,4 @@ następnie wpisana zostaje kwota 450 i wciśniety zostaje przycisk "Zatwierdź"
 ![diagram-klas](https://github.com/tomekk85/BankingApp/blob/master/src/main/resources/class-diagram.png)
 
 **V. Diagram przypadków użycia**
+![](https://github.com/tomekk85/BankingApp/blob/master/src/main/resources/obrazki%20do%20wiki/Diagram%20przypadk%C3%B3w%20u%C5%BCycia.png)
