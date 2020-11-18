@@ -60,6 +60,14 @@ następnie wpisana zostaje kwota 450 i wciśniety zostaje przycisk "Zatwierdź"
 
 ![](https://github.com/tomekk85/BankingApp/blob/master/src/main/resources/obrazki%20do%20wiki/6b%20Wyp%C5%82ata.png)
 
+10) Ekran po wylogowaniu
+
+![](https://github.com/tomekk85/BankingApp/blob/master/src/main/resources/obrazki%20do%20wiki/7%20po%20wylogowaniu.png)
+
+11) Po ponownym zalogowaniu widzimy, że zmiany został zapisane
+
+![](https://github.com/tomekk85/BankingApp/blob/master/src/main/resources/obrazki%20do%20wiki/9%20po%20zalogowaniu.png)
+
 **IV. Diagram klas**
 ![diagram-klas](https://github.com/tomekk85/BankingApp/blob/master/src/main/resources/class-diagram.png)
 
