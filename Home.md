@@ -7,8 +7,8 @@ Welcome to the BankingApp wiki!
 - sprawdzenie salda,
 - dokonanie wpłaty,
 - dokonanie wypłaty
-4) dodanie nowo utworzonego konta do bazy kont
-5) uaktualnienie salda po wykonanych operacjach na koncie(automatycznie)
+4) dodanie nowo utworzonego konta do bazy kont(automatycznie)
+5) uaktualnienie salda po wykonanych operacjach na koncie
 
 **II. Wymagania niefunkcjonalne.**
 1) kontrola wersji za pomocą gita
