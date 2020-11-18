@@ -6,5 +6,13 @@ Aplikacja BankingApp umożliwia:
 - sprawdzenie salda,
 - dokonanie wpłaty,
 - dokonanie wypłaty
+4) dodanie nowo utworzonego konta do bazy kont
+5) uaktualnienie salda po wykonanych operacjach na koncie
+
+Wymagania niefunkcjonalne.
+-kontrola wersji za pomocą gita
+-niezawodność aplikacji- aplikacja stworzona w taki sposób, żeby weliminować jak największą ilość błędów
+-docelowo odnotowywanie wszystkich operacji w logach
+-interface apliakcji wykonany w czytelny dla użytkownika
 
 ![diagram-klas](https://github.com/tomekk85/BankingApp/blob/master/src/main/resources/class-diagram.png)
