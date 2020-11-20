@@ -72,14 +72,19 @@ Tutaj mamy dostępne 3 funkcjonalności
 ## 1) testy
 
 Wydaje się zasadne przeprowadzenie następujących rodzajó testów:
-* testów wydajnościowe – by określić wydajność naszego systemu. Do ich wykonania potrzebujemy wygenerować jak najwięcej działań w systemie. 
-* testów obciążeniowe – w ich trakcie sprawdzamy to, jak się zachowuje nasze oprogramowanie, gdy zwiększa się obciążenie. Zwiększenie liczby użytkowników i wykonywanych przez nich transakcji 
+* testów wydajnościowych – by określić wydajność naszego systemu. Do ich wykonania potrzebujemy wygenerować jak najwięcej działań w systemie. 
+* testów obciążeniowych – w ich trakcie sprawdzamy to, jak się zachowuje nasze oprogramowanie, gdy zwiększa się obciążenie. Zwiększenie liczby użytkowników i wykonywanych przez nich transakcji 
 * testów użyteczności –podczas których sprawdza się łatwość korzystania z oprogramowania bądź jak łatwo użytkownicy uczą się z niego korzystać oraz sprawdza się wygodę użytkowników
 * testów niezawodności by określić niezawodność aplikacji. Sprawdzenie oprogramowania poprzez wykonanie wymaganych funkcji w określonych warunkach.
-* testów przenaszalności(ma to sens) – jest to proces testowy, dzięki któremu określamy przenaszalność. Sprawdzamy jak łatwo oprogramowanie może być przeniesione z jednego środowiska na drugie.
+* testów przenaszalności– jest to proces testowy, dzięki któremu określamy przenaszalność. Sprawdzamy jak łatwo oprogramowanie może być przeniesione z jednego środowiska na drugie.
 
 ## 2) pokrycie kodu
 ## 3) skład zespołu
+
+programistów - 3 os.
+testerów -2 os.
+specjalista(sektor bankowości-preferowana osoba związana z IT) - 1 os.
+
 ## 4) termin wykonania projektu
 ## 5) niezawodność aplikacji- aplikacja stworzona w taki sposób, żeby weliminować jak największą ilość błędów
 * np. w pole PIN można wpisać tylko maksymalnie 4 znaki i tylko cyfry)
