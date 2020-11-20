@@ -47,7 +47,7 @@ Jeżeli operacja logowania kończy się niepowodzeniem użytkownik musi zostać 
 Nieudane logowanie - widok z aplikacji
 
 
-## operacje na koncie:
+## Zarządzanie kontem(operacje na koncie):
 
 Jeżeli proces logowania przebiegnie pomyślnie nastąpi przejście do ekranu aplikacji odpowiedzialnego za zarządznie kontem
 
