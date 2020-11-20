@@ -48,18 +48,18 @@ Jeżeli operacja logowania kończy się niepowodzeniem użytkownik musi zostać 
 4) dodanie nowo utworzonego konta do bazy kont(automatycznie)
 5) uaktualnienie salda po wykonanych operacjach na koncie
 
-**II. Wymagania niefunkcjonalne.**
+# **II. Wymagania niefunkcjonalne.**
 1) niezawodność aplikacji- aplikacja stworzona w taki sposób, żeby weliminować jak największą ilość błędów(np. w pole PIN można wpisać tylko maksymalnie 4 znaki i tylko cyfry)
 2) docelowo odnotowywanie wszystkich operacji w logach
 3) interfejs apliakcji wykonany w czytelny dla użytkownika (np. formatowanie pola do wprowadznia numeru karty "#### #### #### ####")
 
-**III. Diagram klas**
+# **III. Diagram klas**
 ![diagram-klas](https://github.com/tomekk85/BankingApp/blob/master/src/main/resources/class-diagram.png)
 
-**IV. Diagram przypadków użycia**
+# **IV. Diagram przypadków użycia**
 ![](https://github.com/tomekk85/BankingApp/blob/master/src/main/resources/obrazki%20do%20wiki/Diagram%20przypadk%C3%B3w%20u%C5%BCycia.png)
 
-**V. Flow aplikacji**
+# **V. Flow aplikacji**
 
 0) po włączeniu aplikacji pojawia się ekran
 
