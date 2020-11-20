@@ -68,8 +68,10 @@ Tutaj mamy dostępne 3 funkcjonalności
 * użytkownik może podać liczbę z maksymalnie 2 miejsca po przecinku
 
 # **II. Wymagania niefunkcjonalne.**
-## 1) niezawodność aplikacji- aplikacja stworzona w taki sposób, żeby weliminować jak największą ilość błędów(np. w pole PIN można wpisać tylko maksymalnie 4 znaki i tylko cyfry)
-## 2) interfejs apliakcji wykonany w czytelny dla użytkownika (np. formatowanie pola do wprowadznia numeru karty "#### #### #### ####")
+## 1) niezawodność aplikacji- aplikacja stworzona w taki sposób, żeby weliminować jak największą ilość błędów
+* np. w pole PIN można wpisać tylko maksymalnie 4 znaki i tylko cyfry)
+## 2) interfejs apliakcji wykonany w czytelny dla użytkownika 
+* np. formatowanie pola do wprowadznia numeru karty "#### #### #### ####"
 ## 3) testy
 ## 4) pokrycie kodu
 ## 5) skład zespołu
