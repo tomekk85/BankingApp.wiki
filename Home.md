@@ -59,13 +59,14 @@ Tutaj mamy dostępne 3 funkcjonalności
 * użytkownik podaje kwotę, którą chce wpłacić,
 * kwota po zatwierdzeniu operacji powiększa saldo,
 * użytkownik może podać tylko liczbę większą od zera,
-* użytkownik może podać liczbę z maksymalnie 2 miejsca po przecinku
+* użytkownik może podać liczbę z maksymalnie 2 miejscami po przecinku
 
 ## 5) dokonanie wypłaty
 * użytkownik podaje kwotę, którą chce wypłacić,
-* kwota po zatwierdzeniu operacji pomniejsza saldo (możliwe jest dokonanie debetu - saldo jest liczą ujemną),
+* kwota po zatwierdzeniu operacji pomniejsza saldo 
+* (możliwe jest dokonanie debetu - saldo może być liczą ujemną),
 * użytkownik może podać tylko liczbę większą od zera,
-* użytkownik może podać liczbę z maksymalnie 2 miejsca po przecinku
+* użytkownik może podać liczbę z maksymalnie 2 miejscami po przecinku
 
 # **II. Wymagania niefunkcjonalne.**
 
