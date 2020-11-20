@@ -68,10 +68,12 @@ Tutaj mamy dostępne 3 funkcjonalności
 * użytkownik może podać liczbę z maksymalnie 2 miejsca po przecinku
 
 # **II. Wymagania niefunkcjonalne.**
-1) niezawodność aplikacji- aplikacja stworzona w taki sposób, żeby weliminować jak największą ilość błędów(np. w pole PIN można wpisać tylko maksymalnie 4 znaki i tylko cyfry)
-2) docelowo odnotowywanie wszystkich operacji w logach
-3) interfejs apliakcji wykonany w czytelny dla użytkownika (np. formatowanie pola do wprowadznia numeru karty "#### #### #### ####")
-
+## 1) niezawodność aplikacji- aplikacja stworzona w taki sposób, żeby weliminować jak największą ilość błędów(np. w pole PIN można wpisać tylko maksymalnie 4 znaki i tylko cyfry)
+## 2) interfejs apliakcji wykonany w czytelny dla użytkownika (np. formatowanie pola do wprowadznia numeru karty "#### #### #### ####")
+## 3) testy
+## 4) pokrycie kodu
+## 5) skład zespołu
+## 6) termin wykonania projektu
 # **III. Diagram klas**
 ![diagram-klas](https://github.com/tomekk85/BankingApp/blob/master/src/main/resources/class-diagram.png)
 
