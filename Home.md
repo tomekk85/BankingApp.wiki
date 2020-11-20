@@ -7,7 +7,8 @@ Każde konto posiada przypisane:
 * unikalny numer karty 
 * PIN pełniący rolę niejako hasła do logowania
 * Saldo konta – informuje ile środków jest na koncie
-> <wstawić obrazek karty>
+
+![](https://github.com/tomekk85/BankingApp/blob/master/src/main/resources/obrazki%20do%20wiki/card.png)
 
 Numer karty 
 * składa się z 16 cyfr. 
