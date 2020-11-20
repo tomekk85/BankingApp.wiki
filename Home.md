@@ -1,7 +1,7 @@
 Welcome to the BankingApp wiki!
 
 # **I. Wymagania funkcjonalne**
-1) utworzenie nowego konta
+## 1) utworzenie nowego konta
 
 Każde konto posiada przypisane:
 * unikalny numer karty 
