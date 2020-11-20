@@ -88,6 +88,15 @@ Dokonywanie wpłaty w aplikacji cz.II
 * użytkownik może podać tylko liczbę większą od zera,
 * użytkownik może podać liczbę z maksymalnie 2 miejsca po przecinku
 
+![](https://github.com/tomekk85/BankingApp/blob/master/src/main/resources/obrazki%20do%20wiki/6a%20Wyp%C5%82ata.png)
+
+
+Dokonywanie wypłaty w aplikacji cz.I
+
+![](https://github.com/tomekk85/BankingApp/blob/master/src/main/resources/obrazki%20do%20wiki/6b%20Wyp%C5%82ata.png)
+
+Dokonywanie wpłaty w aplikacji cz.II
+
 # **II. Wymagania niefunkcjonalne.**
 1) niezawodność aplikacji- aplikacja stworzona w taki sposób, żeby weliminować jak największą ilość błędów(np. w pole PIN można wpisać tylko maksymalnie 4 znaki i tylko cyfry)
 2) docelowo odnotowywanie wszystkich operacji w logach
