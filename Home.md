@@ -3,10 +3,10 @@ Welcome to the BankingApp wiki!
 **I. Wymagania funkcjonalne**
 1) utworzenie nowego konta
 Każde konto posiada przypisane:
-unikalny numer karty 
-PIN pełniący rolę niejako hasła do logowania
-Saldo konta – informuje ile środków jest na koncie
-<wstawić obrazek karty>
+> unikalny numer karty 
+> PIN pełniący rolę niejako hasła do logowania
+> Saldo konta – informuje ile środków jest na koncie
+> <wstawić obrazek karty>
 
 
 2) logowanie poprzez podanie numeru konta i PINu
