@@ -56,13 +56,13 @@ Tutaj mamy dostępne 3 funkcjonalności
 * podobnie jak punkt wyżej w przypadku wyłączenia i ponownego uruchomienia aplikacji
 
 ## 4) dokonanie wpłaty
-* użytkownik podaję kwotę, którą chce wpłacić,
+* użytkownik podaje kwotę, którą chce wpłacić,
 * kwota po zatwierdzeniu operacji powiększa saldo,
 * użytkownik może podać tylko liczbę większą od zera,
 * użytkownik może podać liczbę z maksymalnie 2 miejsca po przecinku
 
 ## 5) dokonanie wypłaty
-* użytkownik podaję kwotę, którą chce wypłacić,
+* użytkownik podaje kwotę, którą chce wypłacić,
 * kwota po zatwierdzeniu operacji pomniejsza saldo (możliwe jest dokonanie debetu - slado jest liczą ujemną),
 * użytkownik może podać tylko liczbę większą od zera,
 * użytkownik może podać liczbę z maksymalnie 2 miejsca po przecinku
