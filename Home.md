@@ -26,7 +26,7 @@ Saldo
 
 Widok wygenerowanego konta w aplikacji
 
-## 2) logowanie poprzez podanie numeru konta i PINu
+## 2) logowanie
 
 Podczas logowania użytkownik musi podać:
 * Nr karty
