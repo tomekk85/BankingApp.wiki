@@ -22,6 +22,24 @@ Saldo
 
 
 2) logowanie poprzez podanie numeru konta i PINu
+
+Podczas logowania użytkownik musi podać:
+* Nr karty
+* PIN przypisany do danej karty
+
+Aby doszło do zalogowania do aplikacji muszą zostać spełnione 2 warunki
+
+Warunek 1 
+* W pierwszej kolejności sprawdzane jest czy nr karty podany przez użytkownika znajduje się  w systemie(w tym przypadku plik z listą kont). Jeżeli warunek nie jest spełniony logowanie kończy się niepowodzeniem.
+
+Warunek 2 (Sprawdzany tylko, gdy warunek 1 jest spełniony)
+* Jeżeli takie konto(z warunku 1) znajduje się w systemie sprawdzone zostanie czy podany przez użytkownika PIN jest zgodny z PINem w systemie odpowiadającym danemu numerowi karty.
+
+Jeżeli operacja logowania kończy się niepowodzeniem użytkownik musi zostać o tym poinformowany odpowiednim komunikatem. Użytkownik nie jest poinformowany czy nie został spełniony warunek 1, czy warunek 2. Komunikat mówi tylko o niepowodzeniu logowania.
+
+
+
+
 3) operacje na koncie:
 - sprawdzenie salda,
 - dokonanie wpłaty,
