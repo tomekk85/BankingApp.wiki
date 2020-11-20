@@ -63,19 +63,19 @@ Tutaj mamy 3 funkcjonalności
 ## 3) sprawdzanie salda
 * aplikacja umożliwia użytkownikowi śledzenie "na żywo" stanu jego konta,
 * po dokonaniu operacji wpłaty lub wypłaty Saldo ulega zmianie,
-* po wylogowaniu i ponownym zalogowaniu Saldo powinno być takie samo jak w stanie przed wylogowaniem
+* po wylogowaniu i ponownym zalogowaniu Saldo powinno być takie samo jak w stanie przed wylogowaniem,
 * podobnie jak punkt wyżej w przypadku wyłączenia i ponownego uruchomienia aplikacji
 
 ## 4) dokonanie wpłaty
-* użytkownik podaję kwotę, którą chce wpłacić
-* kwota po zatwierdzeniu operacji powiększa saldo
-* użytkownik może podać tylko liczbę większą od zera
+* użytkownik podaję kwotę, którą chce wpłacić,
+* kwota po zatwierdzeniu operacji powiększa saldo,
+* użytkownik może podać tylko liczbę większą od zera,
 * użytkownik może podać liczbę z maksymalnie 2 miejsca po przecinku
  
 ## 5) dokonanie wypłaty
-* użytkownik podaję kwotę, którą chce wypłacić
-* kwota po zatwierdzeniu operacji pomniejsza saldo (możliwe jest dokonanie debetu - slado jest liczą ujemną)
-* użytkownik może podać tylko liczbę większą od zera
+* użytkownik podaję kwotę, którą chce wypłacić,
+* kwota po zatwierdzeniu operacji pomniejsza saldo (możliwe jest dokonanie debetu - slado jest liczą ujemną),
+* użytkownik może podać tylko liczbę większą od zera,
 * użytkownik może podać liczbę z maksymalnie 2 miejsca po przecinku
 
 # **II. Wymagania niefunkcjonalne.**
