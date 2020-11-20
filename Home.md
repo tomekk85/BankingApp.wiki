@@ -14,7 +14,8 @@ Numer karty
 * Zakładamy, że numer karty jest generowany zgodnie z algorytmem Lunha: https://pl.wikipedia.org/wiki/Algorytm_Luhna
 
 PIN 
-* składa się z 4 znaków. Mogą to być tylko cyfry(0-9).
+* składa się z 4 znaków
+* mogą to być tylko cyfry(0-9).
 
 Saldo
 * zaraz po założeniu nowego konta równe zero
