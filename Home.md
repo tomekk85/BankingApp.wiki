@@ -72,7 +72,16 @@ Tutaj mamy 3 funkcjonalności
 * kwota po zatwierdzeniu operacji powiększa saldo,
 * użytkownik może podać tylko liczbę większą od zera,
 * użytkownik może podać liczbę z maksymalnie 2 miejsca po przecinku
+
+![](https://github.com/tomekk85/BankingApp/blob/master/src/main/resources/obrazki%20do%20wiki/5a%20Wp%C5%82ata.png)
+
+Dokonywanie wpłaty w aplikacji cz.I
+
+![](https://github.com/tomekk85/BankingApp/blob/master/src/main/resources/obrazki%20do%20wiki/5b%20Wp%C5%82ata.png)
  
+
+Dokonywanie wpłaty w aplikacji cz.II
+
 ## 5) dokonanie wypłaty
 * użytkownik podaję kwotę, którą chce wypłacić,
 * kwota po zatwierdzeniu operacji pomniejsza saldo (możliwe jest dokonanie debetu - slado jest liczą ujemną),
