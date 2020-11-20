@@ -47,7 +47,7 @@ Jeżeli operacja logowania kończy się niepowodzeniem użytkownik musi zostać 
 Nieudane logowanie - widok z aplikacji
 
 
-## 3) operacje na koncie:
+## operacje na koncie:
 
 Jeżeli proces logowania przebiegnie pomyślnie nastąpi przejście do ekranu aplikacji odpowiedzialnego za zarządznie kontem
 
@@ -60,9 +60,9 @@ Tutaj mamy 3 funkcjonalności
 * dokonanie wpłaty,
 * dokonanie wypłaty
 
-### sprawdzanie salda
-###  dokonanie wpłaty,
-###  dokonanie wypłaty
+## 3) sprawdzanie salda
+## 4) dokonanie wpłaty,
+## 5) dokonanie wypłaty
 
 # **II. Wymagania niefunkcjonalne.**
 1) niezawodność aplikacji- aplikacja stworzona w taki sposób, żeby weliminować jak największą ilość błędów(np. w pole PIN można wpisać tylko maksymalnie 4 znaki i tylko cyfry)
