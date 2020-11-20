@@ -7,12 +7,15 @@ Każde konto posiada przypisane:
 * PIN pełniący rolę niejako hasła do logowania
 * Saldo konta – informuje ile środków jest na koncie
 > <wstawić obrazek karty>
+
 Numer karty 
 * składa się z 16 cyfr. 
 * Zakładamy, że pierwsze sześć cyfr Issuer Identification Number (IIN) jest równe 400000.
 * Zakładamy, że numer karty jest generowany zgodnie z algorytmem Lunha: https://pl.wikipedia.org/wiki/Algorytm_Luhna
+
 PIN 
 * składa się z 4 znaków. Mogą to być tylko cyfry(0-9).
+
 Saldo
 * zaraz po założeniu nowego konta równe zero
 
