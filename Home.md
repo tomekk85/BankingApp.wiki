@@ -11,10 +11,9 @@ Welcome to the BankingApp wiki!
 5) uaktualnienie salda po wykonanych operacjach na koncie
 
 **II. Wymagania niefunkcjonalne.**
-1) kontrola wersji za pomocą gita
-2) niezawodność aplikacji- aplikacja stworzona w taki sposób, żeby weliminować jak największą ilość błędów(np. w pole PIN można wpisać tylko maksymalnie 4 znaki i tylko cyfry)
-3) docelowo odnotowywanie wszystkich operacji w logach
-4) interface apliakcji wykonany w czytelny dla użytkownika (np. formatowanie pola do wprowadznia numeru karty "#### #### #### ####")
+1) niezawodność aplikacji- aplikacja stworzona w taki sposób, żeby weliminować jak największą ilość błędów(np. w pole PIN można wpisać tylko maksymalnie 4 znaki i tylko cyfry)
+2) docelowo odnotowywanie wszystkich operacji w logach
+3) interfejs apliakcji wykonany w czytelny dla użytkownika (np. formatowanie pola do wprowadznia numeru karty "#### #### #### ####")
 
 **III. Flow aplikacji**
 
