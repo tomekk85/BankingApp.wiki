@@ -22,7 +22,7 @@ Saldo
 * zaraz po założeniu nowego konta równe zero
 
 
-2) logowanie poprzez podanie numeru konta i PINu
+## 2) logowanie poprzez podanie numeru konta i PINu
 
 Podczas logowania użytkownik musi podać:
 * Nr karty
@@ -41,12 +41,12 @@ Jeżeli operacja logowania kończy się niepowodzeniem użytkownik musi zostać 
 
 
 
-3) operacje na koncie:
+## 3) operacje na koncie:
 - sprawdzenie salda,
 - dokonanie wpłaty,
 - dokonanie wypłaty
-4) dodanie nowo utworzonego konta do bazy kont(automatycznie)
-5) uaktualnienie salda po wykonanych operacjach na koncie
+## 4) dodanie nowo utworzonego konta do bazy kont(automatycznie)
+## 5) uaktualnienie salda po wykonanych operacjach na koncie
 
 # **II. Wymagania niefunkcjonalne.**
 1) niezawodność aplikacji- aplikacja stworzona w taki sposób, żeby weliminować jak największą ilość błędów(np. w pole PIN można wpisać tylko maksymalnie 4 znaki i tylko cyfry)
