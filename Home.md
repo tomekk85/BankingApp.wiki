@@ -31,7 +31,7 @@ Podczas logowania użytkownik musi podać:
 Aby doszło do zalogowania do aplikacji muszą zostać spełnione 2 warunki
 
 Warunek 1 
-* W pierwszej kolejności sprawdzane jest czy nr karty podany przez użytkownika znajduje się  w systemie(w tym przypadku plik z listą kont). Jeżeli warunek nie jest spełniony logowanie kończy się niepowodzeniem.
+* W pierwszej kolejności sprawdzane jest czy nr karty podany przez użytkownika znajduje się  w systemie. Jeżeli warunek nie jest spełniony logowanie kończy się niepowodzeniem.
 
 Warunek 2 (Sprawdzany tylko, gdy warunek 1 jest spełniony)
 * Jeżeli takie konto(z warunku 1) znajduje się w systemie sprawdzone zostanie czy podany przez użytkownika PIN jest zgodny z PINem w systemie odpowiadającym danemu numerowi karty.
