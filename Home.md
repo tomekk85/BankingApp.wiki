@@ -15,6 +15,12 @@ Welcome to the BankingApp wiki!
 2) docelowo odnotowywanie wszystkich operacji w logach
 3) interfejs apliakcji wykonany w czytelny dla użytkownika (np. formatowanie pola do wprowadznia numeru karty "#### #### #### ####")
 
+**III. Diagram klas**
+![diagram-klas](https://github.com/tomekk85/BankingApp/blob/master/src/main/resources/class-diagram.png)
+
+**IV. Diagram przypadków użycia**
+![](https://github.com/tomekk85/BankingApp/blob/master/src/main/resources/obrazki%20do%20wiki/Diagram%20przypadk%C3%B3w%20u%C5%BCycia.png)
+
 **V. Flow aplikacji**
 
 0) po włączeniu aplikacji pojawia się ekran
@@ -66,9 +72,3 @@ następnie wpisana zostaje kwota 450 i wciśniety zostaje przycisk "Zatwierdź"
 11) Po ponownym zalogowaniu widzimy, że zmiany został zapisane
 
 ![](https://github.com/tomekk85/BankingApp/blob/master/src/main/resources/obrazki%20do%20wiki/9%20po%20zalogowaniu.png)
-
-**III. Diagram klas**
-![diagram-klas](https://github.com/tomekk85/BankingApp/blob/master/src/main/resources/class-diagram.png)
-
-**IV. Diagram przypadków użycia**
-![](https://github.com/tomekk85/BankingApp/blob/master/src/main/resources/obrazki%20do%20wiki/Diagram%20przypadk%C3%B3w%20u%C5%BCycia.png)
