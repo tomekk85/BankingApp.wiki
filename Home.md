@@ -43,8 +43,6 @@ Jeżeli operacja logowania kończy się niepowodzeniem użytkownik musi zostać 
 
 Jeżeli proces logowania przebiegnie pomyślnie nastąpi przejście do ekranu aplikacji odpowiedzialnego za zarządznie kontem
 
-ekran aplikacji po zalogowaniu
-
 Tutaj mamy 3 funkcjonalności
 * sprawdzenie salda,
 * dokonanie wpłaty,
