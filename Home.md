@@ -61,7 +61,11 @@ Tutaj mamy 3 funkcjonalności
 * dokonanie wypłaty
 
 ## 3) sprawdzanie salda
-## 4) dokonanie wpłaty,
+* użytkownik widzi "na żywo" bilans swojego konta,
+* po dokonaniu operacji wpłaty lub wypłaty Saldo ulega zmianie,
+* po wylogowaniu i ponownym zalogowaniu Saldo powinno być takie samo
+
+## 4) dokonanie wpłaty
 ## 5) dokonanie wypłaty
 
 # **II. Wymagania niefunkcjonalne.**
