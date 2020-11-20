@@ -79,7 +79,8 @@ Wydaje się zasadne przeprowadzenie następujących rodzajów testów:
 * testów przenaszalności –  jak łatwo oprogramowanie może być przeniesione z jednego środowiska na drugie.
 
 ## 2) pokrycie kodu
-
+Tutaj proponuję podejście:
+* pokrycie decyzji - dobór przypadków testowych w taki sposób, by powodowały przynajmniej jednokrotne przejście każdej ścieżki decyzji w programie.
 ## 3) skład zespołu
 
 programista - 3 os.
@@ -87,7 +88,7 @@ tester - 2 os.
 specjalista(sektor bankowości-preferowana osoba związana z IT) - 1 os.
 
 ## 4) termin wykonania projektu
-2 tygodnie
+10 dni
 ## 5) niezawodność aplikacji- aplikacja stworzona w taki sposób, żeby weliminować jak największą ilość błędów
 * np. w pole PIN można wpisać tylko maksymalnie 4 znaki i tylko cyfry)
 ## 6) interfejs apliakcji wykonany w czytelny dla użytkownika 
