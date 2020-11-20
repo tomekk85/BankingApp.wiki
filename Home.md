@@ -84,9 +84,9 @@ Tutaj proponuję podejście:
 * pokrycie decyzji - dobór przypadków testowych w taki sposób, by powodowały przynajmniej jednokrotne przejście każdej ścieżki decyzji w programie.
 ## 3) skład zespołu
 
-programista - 3 os.
-tester - 2 os.
-specjalista(sektor bankowości-preferowana osoba związana z IT) - 1 os.
+* programista - 3 os.
+* tester - 2 os.
+* specjalista(sektor bankowości-preferowana osoba związana z IT) - 1 os.
 
 ## 4) termin wykonania projektu
 10 dni
