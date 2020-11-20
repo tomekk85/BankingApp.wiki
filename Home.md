@@ -22,6 +22,7 @@ Saldo
 * zaraz po założeniu nowego konta równe zero
 
 ![](https://github.com/tomekk85/BankingApp/blob/master/src/main/resources/obrazki%20do%20wiki/2%20generowanie%20nowego%20konta.png)
+
 Widok wygenerowanego konta w aplikacji
 
 ## 2) logowanie poprzez podanie numeru konta i PINu
