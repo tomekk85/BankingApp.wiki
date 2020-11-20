@@ -71,21 +71,23 @@ Tutaj mamy dostępne 3 funkcjonalności
 
 ## 1) testy
 
-Wydaje się zasadne przeprowadzenie następujących rodzajó testów:
-* testów wydajnościowych – by określić wydajność naszego systemu. Do ich wykonania potrzebujemy wygenerować jak najwięcej działań w systemie. 
-* testów obciążeniowych – w ich trakcie sprawdzamy to, jak się zachowuje nasze oprogramowanie, gdy zwiększa się obciążenie. Zwiększenie liczby użytkowników i wykonywanych przez nich transakcji 
-* testów użyteczności –podczas których sprawdza się łatwość korzystania z oprogramowania bądź jak łatwo użytkownicy uczą się z niego korzystać oraz sprawdza się wygodę użytkowników
-* testów niezawodności by określić niezawodność aplikacji. Sprawdzenie oprogramowania poprzez wykonanie wymaganych funkcji w określonych warunkach.
-* testów przenaszalności– jest to proces testowy, dzięki któremu określamy przenaszalność. Sprawdzamy jak łatwo oprogramowanie może być przeniesione z jednego środowiska na drugie.
+Wydaje się zasadne przeprowadzenie następujących rodzajów testów:
+* testów wydajnościowych – by określić wydajność systemu. Potrzebujemy wygenerować jak najwięcej działań w systemie. 
+* testów obciążeniowych – by sprawdzić jak się zachowuje aplikacja, gdy zwiększa się obciążenie. Zwiększenie liczby użytkowników i wykonywanych przez nich transakcji 
+* testów użyteczności – by dowiedzieć się jak łatwo użytkownicy uczą się z niego korzystać z aplikacji oraz sprawdza się wygodę użytkowników
+* testów niezawodności - by określić niezawodność aplikacji. Sprawdzenie oprogramowania poprzez wykonanie wymaganych funkcji w określonych warunkach.
+* testów przenaszalności –  jak łatwo oprogramowanie może być przeniesione z jednego środowiska na drugie.
 
 ## 2) pokrycie kodu
+
 ## 3) skład zespołu
 
-programistów - 3 os.
-testerów -2 os.
+programista - 3 os.
+tester - 2 os.
 specjalista(sektor bankowości-preferowana osoba związana z IT) - 1 os.
 
 ## 4) termin wykonania projektu
+2 tygodnie
 ## 5) niezawodność aplikacji- aplikacja stworzona w taki sposób, żeby weliminować jak największą ilość błędów
 * np. w pole PIN można wpisać tylko maksymalnie 4 znaki i tylko cyfry)
 ## 6) interfejs apliakcji wykonany w czytelny dla użytkownika 
