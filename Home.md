@@ -62,6 +62,7 @@ Tutaj mamy 3 funkcjonalności
 
 ## 3) sprawdzanie salda
 * aplikacja umożliwia użytkownikowi śledzenie "na żywo" stanu jego konta,
+* przy pierwszym zalogowaniu saldo ma być równe 0,
 * po dokonaniu operacji wpłaty lub wypłaty Saldo ulega zmianie,
 * po wylogowaniu i ponownym zalogowaniu Saldo powinno być takie samo jak w stanie przed wylogowaniem,
 * podobnie jak punkt wyżej w przypadku wyłączenia i ponownego uruchomienia aplikacji
