@@ -37,6 +37,7 @@ Warunek 2 (Sprawdzany tylko, gdy warunek 1 jest spełniony)
 * Jeżeli takie konto(z warunku 1) znajduje się w systemie sprawdzone zostanie czy podany przez użytkownika PIN jest zgodny z PINem w systemie odpowiadającym danemu numerowi karty.
 
 Jeżeli operacja logowania kończy się niepowodzeniem użytkownik musi zostać o tym poinformowany odpowiednim komunikatem. Użytkownik nie jest poinformowany czy nie został spełniony warunek 1, czy warunek 2. Komunikat mówi tylko o niepowodzeniu logowania.
+
 ![](https://github.com/tomekk85/BankingApp/blob/master/src/main/resources/obrazki%20do%20wiki/3%20Nieudane%20logowanie.png)
 
 
