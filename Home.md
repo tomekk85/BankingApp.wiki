@@ -42,7 +42,7 @@ Warunek 2 (Sprawdzany tylko, gdy warunek 1 jest spełniony)
 Jeżeli operacja logowania kończy się niepowodzeniem użytkownik musi zostać o tym poinformowany odpowiednim komunikatem. Użytkownik nie jest poinformowany czy nie został spełniony warunek 1, czy warunek 2. Komunikat mówi tylko o niepowodzeniu logowania.
 
 ![](https://github.com/tomekk85/BankingApp/blob/master/src/main/resources/obrazki%20do%20wiki/3%20Nieudane%20logowanie.png)
-
+Nieudane logowanie - widok z aplikacji
 
 
 ## 3) operacje na koncie:
