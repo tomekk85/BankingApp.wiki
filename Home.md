@@ -64,7 +64,7 @@ Tutaj mamy dostępne 3 funkcjonalności
 ## 5) dokonanie wypłaty
 * użytkownik podaje kwotę, którą chce wypłacić,
 * kwota po zatwierdzeniu operacji pomniejsza saldo 
-* (możliwe jest dokonanie debetu - saldo może być liczą ujemną),
+* możliwe jest dokonanie debetu - saldo może być liczbą ujemną,
 * użytkownik może podać tylko liczbę większą od zera,
 * użytkownik może podać liczbę z maksymalnie 2 miejscami po przecinku
 
