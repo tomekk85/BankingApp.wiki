@@ -61,9 +61,9 @@ Tutaj mamy 3 funkcjonalności
 * dokonanie wypłaty
 
 ## 3) sprawdzanie salda
-* użytkownik widzi "na żywo" bilans swojego konta,
+* aplikacja umożliwia użytkownikowi śledzenie "na żywo" stanu jego konta,
 * po dokonaniu operacji wpłaty lub wypłaty Saldo ulega zmianie,
-* po wylogowaniu i ponownym zalogowaniu Saldo powinno być takie samo
+* po wylogowaniu i ponownym zalogowaniu Saldo powinno być takie samo jak w stanie przed wylogowaniem
 
 ## 4) dokonanie wpłaty
 ## 5) dokonanie wypłaty
