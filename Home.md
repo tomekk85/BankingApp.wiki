@@ -50,6 +50,9 @@ Nieudane logowanie - widok z aplikacji
 
 Jeżeli proces logowania przebiegnie pomyślnie nastąpi przejście do ekranu aplikacji odpowiedzialnego za zarządznie kontem
 
+![](https://github.com/tomekk85/BankingApp/blob/master/src/main/resources/obrazki%20do%20wiki/4b%20Udane%20logowanie.png)
+
+ekran aplikacji po zalogowaniu
 
 Tutaj mamy 3 funkcjonalności
 * sprawdzenie salda,
