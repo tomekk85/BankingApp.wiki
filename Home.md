@@ -12,7 +12,7 @@ Każde konto posiada przypisane:
 
 Numer karty 
 * składa się z 16 cyfr. 
-* Zakładamy, że pierwsze sześć cyfr, czyli Issuer Identification Number (IIN) jest równe 400000.
+* Zakładamy, że pierwsze sześć cyfr, czyli Bank Identification Number (BIN) jest równe 400000.
 * Zakładamy, że numer karty jest generowany zgodnie z algorytmem Lunha: https://pl.wikipedia.org/wiki/Algorytm_Luhna
 
 PIN 
