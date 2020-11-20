@@ -47,11 +47,14 @@ Nieudane logowanie - widok z aplikacji
 
 
 ## 3) operacje na koncie:
-- sprawdzenie salda,
-- dokonanie wpłaty,
-- dokonanie wypłaty
-## 4) dodanie nowo utworzonego konta do bazy kont(automatycznie)
-## 5) uaktualnienie salda po wykonanych operacjach na koncie
+
+Jeżeli proces logowania przebiegnie pomyślnie nastąpi przejście do ekranu aplikacji odpowiedzialnego za zarządznie kontem
+
+
+Tutaj mamy 3 funkcjonalności
+* sprawdzenie salda,
+* dokonanie wpłaty,
+* dokonanie wypłaty
 
 # **II. Wymagania niefunkcjonalne.**
 1) niezawodność aplikacji- aplikacja stworzona w taki sposób, żeby weliminować jak największą ilość błędów(np. w pole PIN można wpisać tylko maksymalnie 4 znaki i tylko cyfry)
