@@ -95,7 +95,7 @@ Dokonywanie wypłaty w aplikacji cz.I
 
 ![](https://github.com/tomekk85/BankingApp/blob/master/src/main/resources/obrazki%20do%20wiki/6b%20Wyp%C5%82ata.png)
 
-Dokonywanie wpłaty w aplikacji cz.II
+Dokonywanie wypłaty w aplikacji cz.II
 
 # **II. Wymagania niefunkcjonalne.**
 1) niezawodność aplikacji- aplikacja stworzona w taki sposób, żeby weliminować jak największą ilość błędów(np. w pole PIN można wpisać tylko maksymalnie 4 znaki i tylko cyfry)
