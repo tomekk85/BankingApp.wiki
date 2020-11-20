@@ -22,10 +22,6 @@ PIN
 Saldo
 * zaraz po założeniu nowego konta równe zero
 
-![](https://github.com/tomekk85/BankingApp/blob/master/src/main/resources/obrazki%20do%20wiki/2%20generowanie%20nowego%20konta.png)
-
-Widok wygenerowanego konta w aplikacji
-
 ## 2) logowanie
 
 Podczas logowania użytkownik musi podać:
@@ -42,16 +38,10 @@ Warunek 2 (Sprawdzany tylko, gdy warunek 1 jest spełniony)
 
 Jeżeli operacja logowania kończy się niepowodzeniem użytkownik musi zostać o tym poinformowany odpowiednim komunikatem. Użytkownik nie jest poinformowany czy nie został spełniony warunek 1, czy warunek 2. Komunikat mówi tylko o niepowodzeniu logowania.
 
-![](https://github.com/tomekk85/BankingApp/blob/master/src/main/resources/obrazki%20do%20wiki/3%20Nieudane%20logowanie.png)
-
-Nieudane logowanie - widok z aplikacji
-
 
 ## Zarządzanie kontem(operacje na koncie):
 
 Jeżeli proces logowania przebiegnie pomyślnie nastąpi przejście do ekranu aplikacji odpowiedzialnego za zarządznie kontem
-
-![](https://github.com/tomekk85/BankingApp/blob/master/src/main/resources/obrazki%20do%20wiki/4b%20Udane%20logowanie.png)
 
 ekran aplikacji po zalogowaniu
 
@@ -73,29 +63,11 @@ Tutaj mamy 3 funkcjonalności
 * użytkownik może podać tylko liczbę większą od zera,
 * użytkownik może podać liczbę z maksymalnie 2 miejsca po przecinku
 
-![](https://github.com/tomekk85/BankingApp/blob/master/src/main/resources/obrazki%20do%20wiki/5a%20Wp%C5%82ata.png)
-
-Dokonywanie wpłaty w aplikacji cz.I
-
-![](https://github.com/tomekk85/BankingApp/blob/master/src/main/resources/obrazki%20do%20wiki/5b%20Wp%C5%82ata.png)
- 
-
-Dokonywanie wpłaty w aplikacji cz.II
-
 ## 5) dokonanie wypłaty
 * użytkownik podaję kwotę, którą chce wypłacić,
 * kwota po zatwierdzeniu operacji pomniejsza saldo (możliwe jest dokonanie debetu - slado jest liczą ujemną),
 * użytkownik może podać tylko liczbę większą od zera,
 * użytkownik może podać liczbę z maksymalnie 2 miejsca po przecinku
-
-![](https://github.com/tomekk85/BankingApp/blob/master/src/main/resources/obrazki%20do%20wiki/6a%20Wyp%C5%82ata.png)
-
-
-Dokonywanie wypłaty w aplikacji cz.I
-
-![](https://github.com/tomekk85/BankingApp/blob/master/src/main/resources/obrazki%20do%20wiki/6b%20Wyp%C5%82ata.png)
-
-Dokonywanie wypłaty w aplikacji cz.II
 
 # **II. Wymagania niefunkcjonalne.**
 1) niezawodność aplikacji- aplikacja stworzona w taki sposób, żeby weliminować jak największą ilość błędów(np. w pole PIN można wpisać tylko maksymalnie 4 znaki i tylko cyfry)
