@@ -1,7 +1,8 @@
 Welcome to the BankingApp wiki!
 
-**I. Wymagania funkcjonalne**
+# **I. Wymagania funkcjonalne**
 1) utworzenie nowego konta
+
 Każde konto posiada przypisane:
 * unikalny numer karty 
 * PIN pełniący rolę niejako hasła do logowania
