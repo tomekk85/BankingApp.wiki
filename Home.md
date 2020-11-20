@@ -24,6 +24,8 @@ PIN
 Saldo
 * zaraz po założeniu nowego konta równe zero
 
+Nowo założone konto musi zostać zapisane do systemu i być dostępne przy logowaniu
+
 ## 2) logowanie
 
 Podczas logowania użytkownik musi podać:
